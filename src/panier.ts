@@ -23,3 +23,4 @@ export function nombreArticles(panier: LignePanier[]): number {
 export function totalPanier(panier: LignePanier[]): number {
   return panier.reduce((total, ligne) => total + ligne.produit.prix * ligne.quantite, 0);
 }
+
