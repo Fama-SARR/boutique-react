@@ -1,32 +1,34 @@
-# React + TypeScript + Vite
+# boutique-react
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Mini-boutique réalisée avec React et TypeScript (atelier 2).
 
-Currently, two official plugins are available:
+## Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Catalogue de produits avec prix en F CFA
+- Produit épuisé non sélectionnable
+- Ajout et retrait d'articles du panier
+- Calcul du total et du nombre d'articles
+- Recherche par nom et filtre par catégorie
 
-## React Compiler
+## Lancer le projet
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Comparaison des deux ateliers
+
+**1. Réaffichage**
+Dans l'atelier 1, il faut appeler `afficherPanier()` et `afficherCatalogue()` après les changements. Dans l'atelier 2, on ne les appelle jamais : React met l'écran à jour quand l'état change.
+
+**2. Fichiers identiques**
+`types.ts`, `catalogue.ts`, `outils.ts` et `panier.ts`, car ils contiennent des données et des calculs, sans code d'affichage.
+
+**3. Avantage et difficulté**
+Avantage : l'écran se met à jour automatiquement.
+Difficulté : transmettre les fonctions d'un composant à l'autre.
+
+## Lien
+
+https://github.com/Fama-SARR/boutique-react/commits/main/
